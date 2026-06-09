@@ -72,6 +72,8 @@ optional arguments:
 
 ## Changes
 
+* devel:
+  * Update slixmpp to v1.16.0
 * v0.8.10:
   * Update slixmpp to v1.15.0
 * v0.8.9:
