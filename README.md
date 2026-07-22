@@ -72,7 +72,7 @@ optional arguments:
 
 ## Changes
 
-* devel:
+* v0.8.12:
   * Update slixmpp to v1.17.0
 * v0.8.11:
   * Update slixmpp to v1.16.0
